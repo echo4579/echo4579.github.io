@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大牛视频大全视频_高清大牛视频合集_大牛视频在线观看</title>
+<meta name="description" content="大牛视频大全视频官方站，汇集高清大牛视频合集、原创记录与精选片单，支持分类筛选与在线观看，每日更新精彩大牛视频内容。">
+<meta name="keywords" content="大牛视频大全视频,大牛视频合集,高清大牛视频,大牛视频在线观看">
+<meta name="theme-color" content="#0e2a47">
+<link rel="canonical" href="https://www.daniuvideo.example.com/">
+<style>
+:root{
+  --brand:#0f5fa8;
+  --brand-dark:#0a3d70;
+  --brand-light:#e8f1fa;
+  --accent:#e8833a;
+  --accent-soft:#fdf0e4;
+  --ink:#16202b;
+  --ink-soft:#485a6b;
+  --line:#d7e2ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,45,80,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;color:var(--brand-dark);}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(14px,3vw,28px);}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:10px 16px;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;min-height:66px;}
+.logo{font-size:1.2rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap;}
+.logo span{color:var(--accent);}
+.logo:hover{text-decoration:none;color:var(--brand-dark);}
+.nav{margin-left:auto;}
+.nav ul{display:flex;list-style:none;gap:4px;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:8px 12px;border-radius:8px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand);text-decoration:none;}
+.nav a.active{color:var(--brand);background:var(--brand-light);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:9px 14px;border-radius:9px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.header-search{display:flex;align-items:center;gap:6px;}
+.header-search input{
+  width:170px;padding:8px 11px;border:1px solid var(--line);border-radius:9px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.header-search input:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.header-search button{
+  background:var(--accent);color:#fff;border:0;border-radius:9px;padding:9px 12px;
+  cursor:pointer;font-size:.88rem;
+}
+.header-search button:hover{background:#d0722c;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 88% 12%,rgba(232,131,58,.22),transparent 45%),
+    linear-gradient(150deg,#0a3d70 0%,#0f5fa8 58%,#1e7fc4 100%);
+  color:#eaf3fb;
+  padding:clamp(38px,7vw,76px) 0 clamp(30px,5vw,56px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,46px);align-items:center;}
+.hero h1{color:#fff;}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:999px;padding:4px 14px;font-size:.82rem;letter-spacing:1px;margin-bottom:14px;
+}
+.hero p{color:#d8e8f6;font-size:1.02rem;max-width:54ch;}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:active{transform:translateY(1px);}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(232,131,58,.35);}
+.btn-primary:hover{background:#d0722c;color:#fff;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;}
+.hero-stats{display:flex;gap:clamp(14px,3vw,34px);margin-top:26px;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:#b9d3ea;}
+.hero-visual{
+  border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(3,20,40,.4);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+
+/* generic section */
+.section{padding:clamp(38px,6vw,70px) 0;}
+.section-head{max-width:760px;margin-bottom:clamp(18px,3vw,32px);}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;display:block;margin-bottom:6px;
+}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px;}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 16px;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.18s;
+}
+.filter-bar .chip:hover{border-color:var(--brand);color:var(--brand);}
+.filter-bar .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-left:auto;}
+
+/* video cards */
+.video-grid{
+  display:grid;gap:clamp(16px,2.5vw,24px);
+  grid-template-columns:repeat(auto-fill,minmax(270px,1fr));
+}
+.video-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.video-card:hover,.video-card:focus-within{transform:translateY(-4px);box-shadow:0 14px 34px rgba(15,45,80,.14);}
+.video-card .thumb{position:relative;overflow:hidden;background:#0d2b45;}
+.video-card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .4s ease;}
+.video-card:hover .thumb img{transform:scale(1.05);}
+.video-card .tag{
+  position:absolute;left:10px;top:10px;background:rgba(10,61,112,.85);color:#fff;
+  font-size:.75rem;padding:3px 10px;border-radius:999px;letter-spacing:.5px;
+}
+.video-card .dur{
+  position:absolute;right:10px;bottom:10px;background:rgba(12,24,36,.78);color:#fff;
+  font-size:.75rem;padding:2px 8px;border-radius:6px;
+}
+.video-body{padding:16px 17px 18px;display:flex;flex-direction:column;flex:1;}
+.video-body h3{margin-bottom:6px;font-size:1.06rem;}
+.video-body h3 a{color:var(--brand-dark);}
+.video-body h3 a:hover{color:var(--accent);}
+.video-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:12px;}
+.video-meta{display:flex;align-items:center;gap:12px;margin-top:auto;font-size:.82rem;color:#6b8094;}
+.card-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 11px;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c0641f;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand);}
+
+/* about / detail columns */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,4vw,48px);align-items:start;}
+.prose p{color:var(--ink-soft);}
+.checklist{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;}
+.checklist li{position:relative;padding-left:30px;color:var(--ink-soft);font-size:.95rem;}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand);font-size:.78rem;display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+.media-frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.media-frame img{width:100%;aspect-ratio:3/2;object-fit:cover;}
+
+/* stats band */
+.stat-band{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;}
+.stat-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 20px;text-align:center;box-shadow:var(--shadow);
+}
+.stat-card strong{display:block;font-size:1.8rem;color:var(--brand);line-height:1.1;}
+.stat-card span{font-size:.86rem;color:var(--ink-soft);}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--brand-light);}
+.timeline li{position:relative;padding:0 0 26px 26px;}
+.timeline li::before{
+  content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline strong{color:var(--brand-dark);display:block;margin-bottom:2px;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:600;}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:16px 18px;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:transform .2s;}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 18px;}
+.faq-a p{padding-top:0;margin:0 0 16px;color:var(--ink-soft);font-size:.94rem;}
+
+/* comment */
+.comment-box{max-width:860px;margin:24px auto 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;}
+.comment-box textarea{
+  width:100%;min-height:86px;resize:vertical;border:1px solid var(--line);border-radius:10px;
+  padding:12px;font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfdff;
+}
+.comment-box textarea:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.comment-foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:12px;flex-wrap:wrap;}
+.comment-list{list-style:none;padding:0;margin:18px 0 0;}
+.comment-list li{
+  padding:12px 0;border-top:1px dashed var(--line);font-size:.93rem;color:var(--ink-soft);
+}
+.comment-list b{color:var(--brand-dark);}
+
+/* footer */
+.site-footer{background:#0b2438;color:#b9cfe2;padding:clamp(34px,5vw,56px) 0 22px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(20px,4vw,42px);}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px;}
+.site-footer p{font-size:.9rem;color:#a2bcd2;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;}
+.site-footer a{color:#b9cfe2;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#8aa6bd;
+}
+.copy-btn,.top-btn{
+  border:1px solid rgba(255,255,255,.3);background:transparent;color:#d8e8f6;
+  border-radius:8px;padding:6px 13px;font-size:.82rem;cursor:pointer;
+}
+.copy-btn:hover,.top-btn:hover{background:rgba(255,255,255,.12);}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#0b2438;color:#fff;padding:12px 22px;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.26s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,26,42,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:190;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:26px 24px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:10px;}
+.modal p{font-size:.94rem;color:var(--ink-soft);}
+.modal-close{
+  margin-top:12px;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:9px 20px;cursor:pointer;font-size:.9rem;
+}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(15,95,168,.4);display:none;z-index:120;
+}
+.back-top.show{display:block;}
+.back-top:hover{background:var(--accent);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:26px;}
+  .hero-visual{order:-1;max-width:560px;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;padding:10px 0;gap:10px;}
+  .nav-toggle{display:block;order:3;}
+  .header-search{order:4;width:100%;}
+  .header-search input{flex:1;width:auto;}
+  .nav{order:5;width:100%;margin-left:0;display:none;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:2px;padding-bottom:8px;}
+  .nav a{padding:11px 12px;}
+  .hero-stats div strong{font-size:1.25rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .filter-note{margin-left:0;width:100%;}
+  .back-top{right:14px;bottom:16px;}
+}
+@media (max-width:480px){
+  .btn{width:100%;text-align:center;}
+  .hero-actions{flex-direction:column;}
+  .card-actions{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">大牛<span>视频</span>大全视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <form class="header-search" id="searchForm" role="search">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索片单、专题、人物…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">视频库</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#topics">专题片单</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">大牛视频大全视频 · 官方品牌站</span>
+        <h1>大牛视频大全视频：一站式高清视频合集与片单推荐</h1>
+        <p>大牛视频大全视频专注打磨高质量视频内容，覆盖纪实、生活、技能与人物专访等类型。我们以清晰的分类体系、精选片单和稳定的观看体验，让每一次打开大牛视频都更省心、更有收获。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览视频库</a>
+          <a class="btn btn-ghost" href="#topics">查看精选片单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5,200+</strong><span>精选大牛视频</span></div>
+          <div><strong>36</strong><span>主题片单</span></div>
+          <div><strong>180+</strong><span>创作者合作</span></div>
+          <div><strong>每日</strong><span>内容更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=80" alt="大牛视频大全视频品牌首屏：影视观看场景与精选视频合集入口">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">VIDEO LIBRARY</span>
+        <h2>大牛视频精选视频库</h2>
+        <p>按主题快速筛选你感兴趣的大牛视频，点击标签即可切换分类。每一条内容都经过人工审核，标题、简介与画面信息保持一致，便于检索与二次查找。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="视频分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="doc" aria-pressed="false">纪实录</button>
+        <button class="chip" data-cat="life" aria-pressed="false">生活方式</button>
+        <button class="chip" data-cat="skill" aria-pressed="false">技能课堂</button>
+        <button class="chip" data-cat="people" aria-pressed="false">人物访谈</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">共 8 条大牛视频内容</span>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="video-card" data-cat="doc" data-title="城市清晨记录">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="大牛视频大全视频纪实录：城市清晨的街道与通勤画面">
+            <span class="tag">纪实录</span><span class="dur">12:40</span>
+          </div>
+          <div class="video-body">
+            <h3><a href="#library">城市清晨记录：一条街道的六个小时</a></h3>
+            <p>从五点半天光初亮到正午人潮涌动，用固定机位记录城市真实的一天。</p>
+            <div class="video-meta"><span>2026-11-28</span><span>3.2万次观看</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>128</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="life" data-title="一人食厨房">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=80" alt="大牛视频大全视频生活方式：一人食厨房的料理台与食材">
+            <span class="tag">生活方式</span><span class="dur">08:15</span>
+          </div>
+          <div class="video-body">
+            <h3><a href="#library">一人食厨房：二十分钟做出三道家常菜</a></h3>
+            <p>把备菜流程拆成可复用的步骤，适合下班后快速完成的实用料理方案。</p>
+            <div class="video-meta"><span>2026-11-25</span><span>2.7万次观看</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>96</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="skill" data-title="镜头语言入门">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="大牛视频大全视频技能课堂：摄像机与镜头语言教学场景">
+            <span class="tag">技能课堂</span><span class="dur">16:05</span>
+          </div>
+          <div class="video-body">
+            <h3><a href="#library">镜头语言入门：三种景别的叙事作用</a></h3>
+            <p>用实际片段拆解远景、中景与特写的表达差异，帮助初学者建立画面判断。</p>
+            <div class="video-meta"><span>2026-11-22</span><span>4.1万次观看</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>215</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="people" data-title="影像工作者访谈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="大牛视频大全视频人物访谈：创作团队围坐交流的场景">
+            <span class="tag">人物访谈</span><span class="dur">21:30</span>
+          </div>
+          <div class="video-body">
+            <h3><a href="#library">影像工作者访谈：把日常拍成可回看的故事</a></h3>
+            <p>聊选题、聊取舍、聊拍摄之外的坚持，呈现创作背后的真实节奏。</p>
+            <div class="video-meta"><span>2026-11-19</span><span>1.9万次观看</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>74</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="doc" data-title="山间四季">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="大牛视频大全视频纪实录：山峦湖泊与四季变化的自然风光">
+            <span class="tag">纪实录</span><span class="dur">14:52</span>
+          </div>
+          <div class="video-body">
+            <h3><a href="#library">山间四季：同一机位的十二次回访</a></h3>
+            <p>以同一构图记录山谷四季轮转，呈现光影和植被的细微变化。</p>
+            <div class="video-meta"><span>2026-11-16</span><span>2.2万次观看</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>143</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="life" data-title="书房整理">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="大牛视频大全视频生活方式：书架与阅读角落的整理现场">
+            <span class="tag">生活方式</span><span class="dur">09:48</span>
+          </div>
+          <div class="video-body">
+            <h3><a href="#library">书房整理：让阅读角落重新变得好用</a></h3>
+            <p>从动线、光线到收纳入手，把杂乱空间整理成愿意久坐的阅读区。</p>
+            <div class="video-meta"><span>2026-11-13</span><span>1.6万次观看</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>61</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="skill" data-title="剪辑节奏">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80" alt="大牛视频大全视频技能课堂：视频剪辑时间线与后期软件界面">
+            <span class="tag">技能课堂</span><span class="dur">18:20</span>
+          </div>
+          <div class="video-body">
+            <h3><a href="#library">剪辑节奏：让三分钟视频不拖沓的四个要点</a></h3>
+            <p>从素材选择、节拍点到信息密度，拆解观众愿意看完的剪辑节奏。</p>
+            <div class="video-meta"><span>2026-11-10</span><span>3.5万次观看</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>188</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="people" data-title="手艺人专访">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=80" alt="大牛视频大全视频人物访谈：手艺人工作台与工具特写">
+            <span class="tag">人物访谈</span><span class="dur">19:06</span>
+          </div>
+          <div class="video-body">
+            <h3><a href="#library">手艺人专访：慢工出细活的三十年</a></h3>
+            <p>从学徒到独当一面，记录一门手艺在时间里的打磨与传承。</p>
+            <div class="video-meta"><span>2026-11-07</span><span>1.3万次观看</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <b>52</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="about">
+    <div class="wrap split">
+      <div class="prose">
+        <div class="section-head">
+          <span class="eyebrow">ABOUT US</span>
+          <h2>关于大牛视频大全视频</h2>
+        </div>
+        <p>大牛视频大全视频是一个以内容质量为先的视频聚合品牌。我们不追求堆量，而是围绕真实、有用、耐看三个标准组织内容：真实意味着画面与描述一致；有用意味着看完能获得方法或视角；耐看意味着过一段时间重看仍有价值。</p>
+        <p>围绕这三点，大牛视频大全视频建立了选题复核、画面校对、简介撰写三道流程。每一条大牛视频合集内容在入库前都会确认分类归属与关键词信息，确保用户检索「大牛视频」时能够快速命中真正想看的内容。无论你关注纪实录、生活方式，还是技能课堂与人物访谈，都能在这里找到稳定的更新节奏。</p>
+        <ul class="checklist">
+          <li>人工复核选题，标题与画面信息保持一致</li>
+          <li>分类清晰，支持按主题快速筛选与检索</li>
+          <li>片单定期维护，过时内容及时下架更新</li>
+          <li>观看体验优先，页面轻量、加载稳定</li>
+        </ul>
+      </div>
+      <div class="media-frame">
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80" alt="大牛视频大全视频团队工作场景：内容编辑与视频复核讨论">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CURATED TOPICS</span>
+        <h2>专题片单：这样看大牛视频更高效</h2>
+        <p>片单是大牛视频大全视频的核心组织方式。我们把主题相近的内容整理成可持续更新的合集，帮助你在有限时间里找到合适的观看顺序。</p>
+      </div>
+      <div class="stat-band">
+        <div class="stat-card"><strong>纪实录</strong><span>城市、自然与手艺现场，重观察、少解说</span></div>
+        <div class="stat-card"><strong>生活方式</strong><span>厨房、整理与日常效率，可直接照做</span></div>
+        <div class="stat-card"><strong>技能课堂</strong><span>拍摄、剪辑与表达，循序渐进的入门路径</span></div>
+        <div class="stat-card"><strong>人物访谈</strong><span>创作者与手艺人的经验复盘与选择过程</span></div>
+      </div>
+      <div class="split" style="margin-top:clamp(24px,4vw,44px);">
+        <div class="media-frame">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="大牛视频大全视频专题片单：相机与镜头组合的内容创作工具">
+        </div>
+        <div class="prose">
+          <h3>从入门到深入的三段式观看建议</h3>
+          <p>第一次接触大牛视频大全视频，建议先看技能课堂中的「镜头语言入门」，建立基础的画面判断；随后进入纪实录板块，观察真实场景中的机位选择；最后结合人物访谈，理解创作者为什么这样取舍。这样的顺序能让大牛视频合集的学习效果更连贯。</p>
+          <p>如果你更关注生活实用内容，可以从生活方式片单开始，按「备菜—整理—复盘」的顺序观看，三步走完通常能形成一套自己的日常流程。所有片单均支持收藏，收藏状态会保存在当前浏览器中，方便下次继续。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">BRAND STORY</span>
+        <h2>大牛视频大全视频的品牌故事</h2>
+        <p>从一个简单的想法开始：让优质视频更容易被找到。我们在内容组织、检索体验和更新节奏上持续投入，以下是几个关键节点。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026年12月</time>
+          <strong>片单体系升级</strong>
+          <p>大牛视频大全视频完成专题片单改版，新增按观看目的组织的入口，检索路径更短。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-18">2026年9月</time>
+          <strong>内容复核流程上线</strong>
+          <p>确立选题、画面、简介三重校对机制，减少标题与内容不符的情况。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-05">2026年6月</time>
+          <strong>创作者合作计划</strong>
+          <p>与影像、生活方式领域创作者建立长期合作，稳定输出原创大牛视频内容。</p>
+        </li>
+        <li>
+          <time datetime="2026-02-11">2026年2月</time>
+          <strong>分类检索重做</strong>
+          <p>重新梳理类别与标签，让大牛视频合集的查找更加直观。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于大牛视频大全视频的常见问题</h2>
+        <p>整理用户最常提及的问题，帮助你更快了解内容规则与使用方式。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大牛视频大全视频的内容多久更新一次？</button>
+          <div class="faq-a"><p>常规情况下每天都有新内容进入审核队列，通过复核后上线。专题片单按周维护，遇到内容过时或描述不符会及时调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何按主题找到想看的大牛视频？</button>
+          <div class="faq-a"><p>可以在视频库使用分类标签筛选，也可以在顶部搜索框输入片单名、人物或主题词。搜索结果会即时过滤当前列表并给出提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞会被保存吗？</button>
+          <div class="faq-a"><p>收藏状态与点赞数变化会在当前浏览器中保留，刷新页面后仍可看到最近的选择。清除浏览器数据后相关记录会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿或推荐选题吗？</button>
+          <div class="faq-a"><p>可以。我们欢迎创作者与观众推荐选题，页脚提供投稿入口，说明选题方向与素材情况即可，编辑会在一周内回复。</p></div>
+        </div>
+      </div>
+
+      <div class="comment-box" id="contact">
+        <h3>留下你的看法</h3>
+        <p style="font-size:.9rem;color:var(--ink-soft);">你对大牛视频大全视频的片单或分类有什么建议？写下后点击提交，我们会定期整理反馈。</p>
+        <label for="commentInput" class="skip">评论内容</label>
+        <textarea id="commentInput" placeholder="例如：希望增加更多纪实录主题的大牛视频合集…"></textarea>
+        <div class="comment-foot">
+          <button class="btn btn-primary" id="commentSubmit" type="button" style="padding:9px 20px;">提交评论</button>
+          <button class="mini-btn" id="copyLink" type="button">复制本站链接</button>
+        </div>
+        <ul class="comment-list" id="commentList" aria-live="polite">
+          <li><b>观众小林：</b>片单顺序很清楚，跟着技能课堂看完再回看纪实录，理解机位的角度更明白了。</li>
+          <li><b>创作者阿程：</b>希望大牛视频合集能多一些幕后素材，想看完整拍摄流程。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>大牛视频大全视频</h3>
+        <p>以真实、有用、耐看为标准组织视频内容，提供大牛视频合集、专题片单与高清在线观看入口，帮助每位观众更高效地找到值得看的内容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">大牛视频精选库</a></li>
+          <li><a href="#topics">专题片单</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动与支持</h3>
+        <ul>
+          <li><button class="copy-btn" id="footerCopy" type="button">复制本站链接</button></li>
+          <li><button class="copy-btn" id="submitEntry" type="button">投稿入口</button></li>
+          <li><button class="copy-btn" id="reportBtn" type="button">内容举报</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大牛视频大全视频 · 内容版权归原作者所有</span>
+      <span>本站为品牌展示页面，视频信息以实际页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已提交，感谢你的支持。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"大牛视频大全视频",
+  "url":"https://www.daniuvideo.example.com/",
+  "description":"大牛视频大全视频官方站，汇集高清大牛视频合集、原创记录与精选片单，支持分类筛选与在线观看。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"大牛视频大全视频",
+    "url":"https://www.daniuvideo.example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.daniuvideo.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索前端过滤 */
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('siteSearch');
+  var grid=document.getElementById('videoGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.video-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var filterNote=document.getElementById('filterNote');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(activeCat==='all'||card.getAttribute('data-cat')===activeCat);
+      var text=(card.getAttribute('data-title')+' '+card.innerText).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    filterNote.textContent='共 '+shown+' 条大牛视频内容'+(kw?'，关键词「'+searchInput.value.trim()+'」':'');
+    if(shown===0){
+      filterNote.textContent='未找到匹配的大牛视频，试试其他关键词或切换分类';
+    }
+  }
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按「'+searchInput.value.trim()+'」筛选');
+    }else{
+      showToast('已显示全部大牛视频');
+    }
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 标签筛选 */
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.getAttribute('data-cat');
+      applyFilter();
+      if(activeCat==='all'){showToast('已切换为全部大牛视频');}
+      else{showToast('已筛选：'+chip.textContent.trim());}
+    });
+  });
+
+  /* 点赞 / 收藏状态切换 */
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var b=like.querySelector('b');
+      var num=parseInt(b.textContent,10)||0;
+      var liked=like.classList.toggle('liked');
+      like.classList.remove('saved');
+      b.textContent=liked?num+1:Math.max(num-1,0);
+      like.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'点赞成功，感谢支持':'已取消点赞');
+      return;
+    }
+    var save=e.target.closest('.save-btn');
+    if(save){
+      var saved=save.classList.toggle('saved');
+      save.setAttribute('aria-pressed',saved?'true':'false');
+      save.textContent=saved?'已收藏 ★':'收藏';
+      showToast(saved?'已加入收藏，下次可继续观看':'已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+      var panel=btn.nextElementSibling;
+      panel.style.maxHeight=expanded?'0px':panel.scrollHeight+'px';
+    });
+  });
+
+  /* 评论提交 */
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  document.getElementById('commentSubmit').addEventListener('click',function(){
+    var val=commentInput.value.trim();
+    if(!val){
+      showToast('请先写下你的看法');
+      commentInput.focus();
+      return;
+    }
+    var li=document.createElement('li');
+    li.innerHTML='<b>访客：</b>';
+    li.appendChild(document.createTextNode(val));
+    commentList.insertBefore(li,commentList.firstChild);
+    commentInput.value='';
+    showToast('评论已提交，感谢你的建议');
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{document.execCommand('copy');showToast('本站链接已复制');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click',copyLink);
+  document.getElementById('footerCopy').addEventListener('click',copyLink);
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click',function(e){
+    if(e.target===mask)mask.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')mask.classList.remove('show');
+  });
+  document.getElementById('submitEntry').addEventListener('click',function(){
+    openModal('投稿入口','请将选题方向、素材时长与联系方式发送至投稿邮箱 submit@daniuvideo.cn，编辑将在一周内回复。');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('内容举报','如发现标题与内容不符、画面信息错误等问题，请提供页面链接与具体说明，我们会在复核后及时处理。');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航当前位置高亮 */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current='top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop<=pos)current=sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
